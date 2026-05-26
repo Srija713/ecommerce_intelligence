@@ -1,0 +1,118 @@
+category,week,current_price
+Air Conditioners,2026-02-23,31234.0
+Air Conditioners,2026-03-02,31278.0
+Air Conditioners,2026-03-09,31048.0
+Air Conditioners,2026-03-16,31032.0
+Air Conditioners,2026-03-23,31348.0
+Air Conditioners,2026-03-30,31424.0
+Air Conditioners,2026-04-06,31282.0
+Air Conditioners,2026-04-13,31248.0
+Air Conditioners,2026-04-20,31358.0
+Air Conditioners,2026-04-27,31364.0
+Air Conditioners,2026-05-04,31022.0
+Air Conditioners,2026-05-11,31170.0
+Air Conditioners,2026-05-18,31176.0
+Cameras,2026-02-23,62625.0
+Cameras,2026-03-02,62310.42
+Cameras,2026-03-09,62489.58
+Cameras,2026-03-16,62416.67
+Cameras,2026-03-23,62802.08
+Cameras,2026-03-30,62583.33
+Cameras,2026-04-06,62252.08
+Cameras,2026-04-13,62416.67
+Cameras,2026-04-20,62475.0
+Cameras,2026-04-27,62295.83
+Cameras,2026-05-04,62156.25
+Cameras,2026-05-11,61504.17
+Cameras,2026-05-18,61350.0
+Laptops,2026-02-23,62433.33
+Laptops,2026-03-02,62615.38
+Laptops,2026-03-09,62853.85
+Laptops,2026-03-16,63129.49
+Laptops,2026-03-23,63408.97
+Laptops,2026-03-30,63011.54
+Laptops,2026-04-06,62908.97
+Laptops,2026-04-13,62856.41
+Laptops,2026-04-20,62928.21
+Laptops,2026-04-27,62696.15
+Laptops,2026-05-04,62564.1
+Laptops,2026-05-11,62833.33
+Laptops,2026-05-18,62962.82
+Refrigerators,2026-02-23,51276.47
+Refrigerators,2026-03-02,51008.82
+Refrigerators,2026-03-09,51138.24
+Refrigerators,2026-03-16,51320.59
+Refrigerators,2026-03-23,51052.94
+Refrigerators,2026-03-30,51020.59
+Refrigerators,2026-04-06,50864.71
+Refrigerators,2026-04-13,50641.18
+Refrigerators,2026-04-20,50870.59
+Refrigerators,2026-04-27,50917.65
+Refrigerators,2026-05-04,51117.65
+Refrigerators,2026-05-11,51444.12
+Refrigerators,2026-05-18,51935.29
+Smart TVs,2026-02-23,49246.67
+Smart TVs,2026-03-02,49742.22
+Smart TVs,2026-03-09,49782.22
+Smart TVs,2026-03-16,49600.0
+Smart TVs,2026-03-23,49102.22
+Smart TVs,2026-03-30,49200.0
+Smart TVs,2026-04-06,48915.56
+Smart TVs,2026-04-13,48755.56
+Smart TVs,2026-04-20,48753.33
+Smart TVs,2026-04-27,49020.0
+Smart TVs,2026-05-04,48993.33
+Smart TVs,2026-05-11,49128.89
+Smart TVs,2026-05-18,49348.89
+Smartphones,2026-02-23,38450.88
+Smartphones,2026-03-02,38353.51
+Smartphones,2026-03-09,38322.81
+Smartphones,2026-03-16,38194.74
+Smartphones,2026-03-23,38384.21
+Smartphones,2026-03-30,38397.37
+Smartphones,2026-04-06,38401.75
+Smartphones,2026-04-13,38407.02
+Smartphones,2026-04-20,38326.32
+Smartphones,2026-04-27,38378.07
+Smartphones,2026-05-04,38510.53
+Smartphones,2026-05-11,38621.93
+Smartphones,2026-05-18,38618.42
+Smartwatches,2026-02-23,32045.65
+Smartwatches,2026-03-02,32286.96
+Smartwatches,2026-03-09,32156.52
+Smartwatches,2026-03-16,31978.26
+Smartwatches,2026-03-23,31873.91
+Smartwatches,2026-03-30,31860.87
+Smartwatches,2026-04-06,31756.52
+Smartwatches,2026-04-13,31813.04
+Smartwatches,2026-04-20,32060.87
+Smartwatches,2026-04-27,32113.04
+Smartwatches,2026-05-04,32043.48
+Smartwatches,2026-05-11,31913.04
+Smartwatches,2026-05-18,32132.61
+Tablets,2026-02-23,31733.33
+Tablets,2026-03-02,31810.42
+Tablets,2026-03-09,31991.67
+Tablets,2026-03-16,32147.92
+Tablets,2026-03-23,32079.17
+Tablets,2026-03-30,32143.75
+Tablets,2026-04-06,32008.33
+Tablets,2026-04-13,32056.25
+Tablets,2026-04-20,32006.25
+Tablets,2026-04-27,32004.17
+Tablets,2026-05-04,32222.92
+Tablets,2026-05-11,32262.5
+Tablets,2026-05-18,32360.42
+Washing Machines,2026-02-23,41405.41
+Washing Machines,2026-03-02,41467.57
+Washing Machines,2026-03-09,41481.08
+Washing Machines,2026-03-16,41378.38
+Washing Machines,2026-03-23,41351.35
+Washing Machines,2026-03-30,41608.11
+Washing Machines,2026-04-06,41783.78
+Washing Machines,2026-04-13,41762.16
+Washing Machines,2026-04-20,41886.49
+Washing Machines,2026-04-27,41608.11
+Washing Machines,2026-05-04,41545.95
+Washing Machines,2026-05-11,41156.76
+Washing Machines,2026-05-18,40978.38

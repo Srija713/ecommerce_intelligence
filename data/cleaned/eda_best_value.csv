@@ -1,0 +1,21 @@
+id,name,brand,category,current_price,discount_pct,rating,review_count,value_score
+817d7c591fc0,Daikin 2 Ton 5 Star Inverter AC,Daikin,Air Conditioners,36200.0,8,5.0,6904,44.2
+f57756eb1910,ASUS ROG Strix G16 Gaming Laptop,Asus,Laptops,110000.0,12,4.5,13970,42.951
+89441ff3d909,Daikin 1 Ton 3 Star Inverter AC,Daikin,Air Conditioners,45500.0,5,4.2,27369,42.912
+2e4b73f205cd,boAt Rockerz 550 Bluetooth Headphone,boAt,Smartphones,1200.0,35,4.9,5904,42.549
+641589218146,Samsung Galaxy Tab S9+,Samsung,Tablets,24700.0,10,4.6,9490,42.127
+0eb0b7cfb1da,Whirlpool 340L Double Door Refrigerator,Whirlpool,Refrigerators,46300.0,8,4.3,14459,41.19
+265622703e0c,Samsung Galaxy Watch FE,Samsung,Smartwatches,19300.0,20,4.7,6108,40.972
+edab557cad6b,Voltas 1 Ton 5 Star Window AC,Voltas,Air Conditioners,21400.0,5,4.0,25539,40.592
+29662d447d2f,Samsung 55 inch QLED 4K Smart TV,Samsung,Smart TVs,37800.0,20,5.0,3249,40.432
+38564ff3f506,LG 48 inch OLED G3 Smart TV,Lg,Smart TVs,83000.0,20,5.0,2902,39.867
+32d7039c7147,LG 8 Kg Front Load Washing Machine,Lg,Washing Machines,51600.0,5,4.6,5673,39.761
+0eeca86a0786,Apple Watch Series SE 2 GPS 41mm,Apple,Smartwatches,34600.0,35,4.6,5649,39.741
+4c28df29efa0,Whirlpool 340L Double Door Refrigerator,Whirlpool,Refrigerators,17100.0,40,4.9,2987,39.212
+1bbe710455a4,Canon EOS 1500D DSLR Camera,Canon,Cameras,76300.0,12,4.4,7257,39.115
+5b81b0da9c3b,Sony Alpha a7 IV Mirrorless Camera,Sony,Cameras,52300.0,12,4.7,3998,38.981
+cbc5bd717a94,Sony WH-1000XM4 Wireless Headphones,Sony,Smartphones,21500.0,5,4.9,2829,38.945
+7fdcc6e73e0a,Samsung Galaxy Tab S8 Ultra,Samsung,Tablets,37300.0,0,4.2,10077,38.716
+785c2959636b,Voltas 1.5 Ton 3 Star Window AC,Voltas,Air Conditioners,34600.0,0,4.0,15572,38.613
+b1cd588f0af5,Whirlpool 265L Double Door Refrigerator,Whirlpool,Refrigerators,23200.0,40,4.1,11733,38.418
+879cecde1e2e,Samsung Galaxy Watch FE,Samsung,Smartwatches,18600.0,30,4.1,11092,38.188
